@@ -28,3 +28,5 @@ python image_preprocessing.py
 ## 상태 확인
 ```bash
 git status
+
+## Project Complete
